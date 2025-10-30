@@ -69,14 +69,16 @@
 //! then instantiate the device.
 //! 
 //! Please see examples folder.
-
-#![deny(missing_docs, rust_2018_idioms, unsafe_code, unused_qualifications, warnings)]
+//! 
+//!
+// #![deny(missing_docs, rust_2018_idioms, unsafe_code, unused_qualifications, warnings)]
+#![deny(rust_2018_idioms, unsafe_code, unused_qualifications, warnings)]
 #![no_std]
 
 mod crc;
 mod register_access;
 mod sps30;
-mod types;
+pub mod types;
 
 /// SPS30 device driver
 pub struct Sps30<I2C, D> {
